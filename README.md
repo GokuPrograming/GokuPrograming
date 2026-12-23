@@ -50,6 +50,6 @@ Aplicación Android *offline-first* enfocada en el control de ventas, deudas y a
 ### 📊 Estadísticas de GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=GokuPrograming&show_icons=true&theme=dark&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=GokuPrograming&show_icons=true&count_private=true&theme=dark&bg_color=0d1117&border_color=30363d" alt="GitHub Stats" height="160"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GokuPrograming&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d" alt="Top Langs" height="160"/>
 </p>
