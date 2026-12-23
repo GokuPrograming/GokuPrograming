@@ -1,14 +1,12 @@
-# ¡Hola! Soy Miguel Vera Franco 👋
+<h1 align="center">Hola, soy Miguel Vera Franco 👋</h1>
 
-Desarrollador de Software e Ingeniero en Sistemas Computacionales (con tesis en revisión sobre detección de fallas en imágenes térmicas con ResNet-50). Me enfoco en crear aplicaciones web, móviles y de escritorio funcionales, escalables y con interfaces limpias.
+<p align="center">
+  <strong>Desarrollador de Software Full Stack & Mobile</strong><br/>
+  Ingeniero en Sistemas Computacionales · Cortazar, Guanajuato, México<br/>
+  <em>Abierto a oportunidades remotas o en la zona Celaya / Bajío</em>
+</p>
 
-📍 Cortazar, Guanajuato, México | 💬 Abierto a colaboraciones y oportunidades laborales (remotas o en la zona Celaya / Bajío).
-
----
-
-### 🔗 Conecta conmigo
-
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/miguel-v-b24524129/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -22,34 +20,43 @@ Desarrollador de Software e Ingeniero en Sistemas Computacionales (con tesis en 
 
 ---
 
+### 👨‍💻 Sobre mí
+
+Me enfoco en construir aplicaciones **web, móviles y de escritorio** funcionales, rápidas y con interfaces limpias.
+
+- 💼 **Experiencia previa:** Desarrollo de módulos de cobranza y reportes en Java, además de administración de instancias y respaldos en AWS (EC2 / RDS).
+- 🧠 **Tesis en revisión:** Detección de fallas en imágenes térmicas mediante transferencia de aprendizaje con **ResNet-50**.
+- ⚡ **Enfoque actual:** Desarrollo móvil multiplataforma con Kotlin Multiplatform y APIs escalables con Node.js, Fastify y PostgreSQL.
+
+---
+
 ### 🛠️ Stack Tecnológico
 
-* **Lenguajes:** Java, Kotlin, Dart, TypeScript, JavaScript, Python, PHP
-* **Frontend & Mobile:** Jetpack Compose (KMP), Flutter, React, Next.js
-* **Backend & APIs:** Node.js (Fastify, Express), Spring Boot, Prisma
-* **Bases de Datos & Cloud:** PostgreSQL (Neon), MySQL, SQL Server, Firebase, AWS (EC2, RDS), Cloudflare R2, Vercel
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,dart,ts,js,py,php&theme=dark" alt="Lenguajes" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,spring,prisma&theme=dark" alt="Frameworks y Backend" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,aws,cloudflare,vercel,git&theme=dark" alt="Bases de Datos y Cloud" />
+</p>
 
 ---
 
 ### 🚀 Proyectos Destacados
 
-#### 📱 Agenda Financiera *(En desarrollo)*
-App móvil de finanzas personales construida con **Kotlin Multiplatform (Jetpack Compose)** y backend en **Node.js, Fastify, TypeScript y Prisma**. Conectada a PostgreSQL (Neon) con autenticación vía Firebase/Google para control de deudas, compras a meses y suscripciones.
-- **Tech:** `KMP` `Jetpack Compose` `Fastify` `PostgreSQL` `Vercel`
+| Proyecto | Descripción | Stack | Enlace |
+| :--- | :--- | :--- | :---: |
+| **📱 Agenda Financiera** <br> *(En desarrollo)* | App móvil de finanzas personales para control de deudas, compras a meses y suscripciones con autenticación Google/Firebase. | `KMP` `Jetpack Compose` `Fastify` `Prisma` `Neon` | *Privado* |
+| **🛒 Mi Mercadito Local** | Plataforma web y móvil (directorio y punto de venta) para comercios locales con almacenamiento de imágenes en la nube. | `React` `Flutter` `Node.js` `PostgreSQL` `R2` | [Ver sitio](https://mi-mercadito-local.vercel.app/) |
+| **📒 Mi Agenda de Ventas** | App Android *offline-first* para control de ventas, deudas y abonos por producto con respaldos en Google Drive. | `Flutter` `Dart` `Local DB` `Drive API` | [Descargar App](https://mi-agenda-de-ventas.it.uptodown.com/android) |
 
-#### 🛒 Mi Mercadito Local
-Plataforma web y móvil (directorio y punto de venta) diseñada para comercios locales y negocios de comida. Incluye almacenamiento optimizado de imágenes en la nube.
-- **Tech:** `React` `Flutter` `Node.js` `PostgreSQL` `Cloudflare R2`
-- [🔗 Ver Sitio](https://mi-mercadito-local.vercel.app/)
+---
 
-#### 📒 Mi Agenda de Ventas
-Aplicación Android *offline-first* enfocada en el control de ventas, deudas y abonos individuales por producto, con respaldos semiautomáticos en Google Drive.
-- **Tech:** `Flutter` `Dart` `Local DB` `Google Drive API`
-- [🔗 Ver repositorio](https://mi-agenda-de-ventas.it.uptodown.com/android)
+### 📊 Actividad en GitHub
 
-### 📊 Estadísticas de GitHub
-
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GokuPrograming&theme=dark&background=0d1117&border=30363d&ring=238636&fire=238636&currStreakLabel=c9d1d9" alt="GitHub Streak" height="160"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GokuPrograming&layout=compact&theme=dark&bg_color=0d1117&border_color=30363d" alt="Top Langs" height="160"/>
 </p>
