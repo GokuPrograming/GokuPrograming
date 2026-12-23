@@ -42,8 +42,8 @@ Construyo software **web, móvil y de escritorio** orientado a resolver problema
 - **Investigación (tesis en revisión):** Clasificación de fallas en imágenes térmicas de componentes electrónicos mediante transferencia de aprendizaje con **ResNet-50** y explicabilidad visual con **Grad-CAM**.
 - **Enfoque actual:** Apps multiplataforma con **Kotlin Multiplatform (Jetpack Compose)** y APIs escalables con **Node.js, Fastify, Prisma y PostgreSQL**.
 
-#### ⚡ Cómo construyo
-`Arquitectura eficiente (Zero/Low-Cost)` · `UI minimalista de alto contraste` · `Integridad de datos y fechas puras (UTC-safe)` · `Mentalidad end-to-end (Backend + Mobile + Cloud)`
+#### Principios de ingeniería
+`Arquitectura Modular & Extensible` · `POO & Principios SOLID` · `Optimización & Lazy Loading` · `Integridad de datos (UTC-safe)` · `Infraestructura eficiente (Zero/Low-Cost)` · `UI minimalista de alto contraste` · `Enfoque end-to-end (Backend + Mobile + Cloud)`
 
 ---
 
