@@ -3,7 +3,7 @@
 <p align="center">
   <strong>Desarrollador de Software Full Stack & Mobile</strong><br/>
   Ingeniero en Sistemas Computacionales · Cortazar, Guanajuato, México<br/>
-  <em>Abierto a oportunidades remotas o en la zona Celaya / Bajío</em>
+  <em>Disponible para vacantes remotas o en el corredor industrial Celaya / Villagrán / Apaseo el Grande</em>
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
 
 ### 👨‍💻 Sobre mí
 
-Me enfoco en construir aplicaciones **web, móviles y de escritorio** funcionales, rápidas y con interfaces limpias.
+Construyo aplicaciones **web, móviles y de escritorio** enfocadas en resolver problemas reales de negocio, con arquitectura limpia, costos de infraestructura optimizados e interfaces minimalistas.
 
-- 💼 **Experiencia previa:** Desarrollo de módulos de cobranza y reportes en Java, además de administración de instancias y respaldos en AWS (EC2 / RDS).
-- 🧠 **Tesis en revisión:** Detección de fallas en imágenes térmicas mediante transferencia de aprendizaje con **ResNet-50**.
-- ⚡ **Enfoque actual:** Desarrollo móvil multiplataforma con Kotlin Multiplatform y APIs escalables con Node.js, Fastify y PostgreSQL.
+- 💼 **Experiencia previa:** Desarrollo de módulos de cobranza y reportes en Java (PDF/Excel), resolución de incidencias y administración de instancias y respaldos en **AWS (EC2 / RDS)**.
+- 🧠 **Tesis (en revisión):** Clasificación de fallas en imágenes térmicas de componentes electrónicos usando transferencia de aprendizaje con **ResNet-50** y visualizaciones **Grad-CAM**.
+- ⚡ **Enfoque actual:** Aplicaciones multiplataforma con **Kotlin Multiplatform (Jetpack Compose)** y APIs escalables con **Node.js, Fastify, Prisma y PostgreSQL**.
 
 ---
 
@@ -44,13 +44,14 @@ Me enfoco en construir aplicaciones **web, móviles y de escritorio** funcionale
 
 ---
 
-### 🚀 Proyectos Destacados
+### 🚀 Portafolio de Proyectos Destacados
 
-| Proyecto | Descripción | Stack | Enlace |
+| Proyecto | Qué resuelve y decisiones técnicas | Stack | Enlace |
 | :--- | :--- | :--- | :---: |
-| **📱 Agenda Financiera** <br> *(En desarrollo)* | App móvil de finanzas personales para control de deudas, compras a meses y suscripciones con autenticación Google/Firebase. | `KMP` `Jetpack Compose` `Fastify` `Prisma` `Neon` | *Privado* |
-| **🛒 Mi Mercadito Local** | Plataforma web y móvil (directorio y punto de venta) para comercios locales con almacenamiento de imágenes en la nube. | `React` `Flutter` `Node.js` `PostgreSQL` `R2` | [Ver sitio](https://mi-mercadito-local.vercel.app/) |
-| **📒 Mi Agenda de Ventas** | App Android *offline-first* para control de ventas, deudas y abonos por producto con respaldos en Google Drive. | `Flutter` `Dart` `Local DB` `Drive API` | [Descargar App](https://mi-agenda-de-ventas.it.uptodown.com/android) |
+| **📱 Agenda Financiera** <br> *(En desarrollo)* | App móvil de finanzas personales para control de deudas, compras a meses y suscripciones. Manejo de fechas puras sin zona horaria para evitar desfasamientos UTC y autenticación con Google/Firebase. | `KMP` `Jetpack Compose` `Fastify` `Prisma` `Neon` `Vercel` | *Repo privado* |
+| **🛒 Mi Mercadito Local** | Plataforma web y móvil (directorio y punto de venta) para comercios locales y negocios de comida. Gestión de catálogo y almacenamiento optimizado de imágenes en la nube sin costos fijos. | `React` `Flutter` `Node.js` `PostgreSQL` `Cloudflare R2` | [Ver sitio](https://mi-mercadito-local.vercel.app/) |
+| **📒 Mi Agenda de Ventas** | App Android *offline-first* para el control de ventas, deudas y abonos individuales por producto. Respaldos semiautomáticos en Google Drive e inicio de sesión con Google. | `Flutter` `Dart` `Local DB` `Drive API` | [Descargar App](https://mi-agenda-de-ventas.it.uptodown.com/android) |
+| **🧁 Catálogo Web para Repostería** | Sitio web responsivo con catálogo de productos administrable, diseñado para mejorar la presentación y pedidos de negocios locales. | `Next.js` `PostgreSQL` | *Repo privado* |
 
 ---
 
