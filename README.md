@@ -2,9 +2,10 @@
 
   <h1>Miguel Vera Franco</h1>
 
-<p>
+  <p>
     <strong>Ingeniero en Sistemas Computacionales · Full Stack &amp; Mobile</strong>
   </p>
+
   <p>
     <img src="https://img.shields.io/badge/Focus-Web_%26_Mobile-111111?style=flat-square" alt="Focus" />
     <img src="https://img.shields.io/badge/Backend-Node.js_%7C_Fastify_%7C_Spring-111111?style=flat-square" alt="Backend" />
@@ -14,6 +15,10 @@
   <p>
     <sub>Cortazar, Guanajuato, México · Disponible remoto o en el corredor Celaya / Villagrán / Apaseo el Grande</sub>
   </p>
+
+  <blockquote>
+    <em>Sistemas confiables, UI de alto contraste y arquitectura pensada para durar sin inflar costos.</em>
+  </blockquote>
 
   <p>
     <a href="https://www.linkedin.com/in/miguel-v-b24524129/" target="_blank">
@@ -34,34 +39,36 @@
 
 ---
 
-### 👨‍💻 Sobre mí
+### Perfil Técnico
 
-Construyo software **web, móvil y de escritorio** orientado a resolver problemas reales de negocio, con código mantenible, costos de infraestructura optimizados e interfaces minimalistas.
+Construyo aplicaciones **web, móviles y de escritorio** enfocadas en operación real, mantenibilidad y eficiencia.
 
-- **Experiencia previa:** Desarrollo de módulos de cobranza y reportes en **Java (PDF/Excel)**, resolución de incidencias y administración de instancias y respaldos en **AWS (EC2 / RDS)**.
+- **Trayectoria:** Desarrollo de módulos de cobranza y reportes en **Java (PDF/Excel)**, resolución de incidencias y administración de instancias y respaldos en **AWS (EC2 / RDS)**.
 - **Investigación (tesis en revisión):** Clasificación de fallas en imágenes térmicas de componentes electrónicos mediante transferencia de aprendizaje con **ResNet-50** y explicabilidad visual con **Grad-CAM**.
-- **Enfoque actual:** Apps multiplataforma con **Kotlin Multiplatform (Jetpack Compose)** y APIs escalables con **Node.js, Fastify, Prisma y PostgreSQL**.
+- **Frente actual:** Apps multiplataforma con **Kotlin Multiplatform (Jetpack Compose)** y APIs con **Node.js, Fastify, Prisma y PostgreSQL**.
 
 #### Principios de ingeniería
 `Arquitectura Modular & Extensible` · `POO & Principios SOLID` · `Optimización & Lazy Loading` · `Integridad de datos (UTC-safe)` · `Infraestructura eficiente (Zero/Low-Cost)` · `UI minimalista de alto contraste` · `Enfoque end-to-end (Backend + Mobile + Cloud)`
 
 ---
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,kotlin,dart,ts,js,py,php&theme=dark" alt="Lenguajes" />
   <br/>
   <img src="https://skillicons.dev/icons?i=flutter,react,nextjs,nodejs,spring,prisma&theme=dark" alt="Frameworks y Backend" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,aws,cloudflare,vercel,git&theme=dark" alt="Bases de Datos y Cloud" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,aws,cloudflare,vercel,git,gitlab&theme=dark" alt="Bases de Datos, Cloud y Git" />
+  <br/>
+  <sub><strong>Gestión &amp; Colaboración:</strong> GitLab · GitKraken · Jira · Trello · Notion</sub>
 </div>
 
 ---
 
-### 🚀 Portafolio de Proyectos Destacados
+### Portafolio de Proyectos Destacados
 
-| Proyecto | Descripción & Decisiones Técnicas | Stack | Estado / Enlace |
+| Proyecto | Descripción &amp; Decisiones Técnicas | Stack | Estado / Enlace |
 | :--- | :--- | :--- | :---: |
 | **Agenda Financiera** | App móvil de finanzas personales para control de deudas, compras a meses y suscripciones. Fechas puras sin zona horaria para evitar desfasamientos UTC y autenticación con Google/Firebase. | `KMP` `Compose` `Fastify` `Prisma` `Neon` `Vercel` | *En desarrollo*<br>*(Privado)* |
 | **Mi Mercadito Local** | Plataforma web y móvil (directorio y punto de venta) para comercios locales y negocios de comida. Gestión de catálogo y almacenamiento de imágenes en la nube sin costos fijos. | `React` `Flutter` `Node.js` `PostgreSQL` `R2` | [Ver sitio ↗](https://mi-mercadito-local.vercel.app/) |
@@ -70,7 +77,7 @@ Construyo software **web, móvil y de escritorio** orientado a resolver problema
 
 ---
 
-### 🎓 Formación & Certificaciones
+### Formación &amp; Certificaciones
 
 - **Ingeniería en Sistemas Computacionales** — Tecnológico de México en Celaya *(Tesis en revisión)*
 - **Técnico en Soporte y Mantenimiento de Equipo de Cómputo** — CBTIS No. 172
@@ -79,14 +86,14 @@ Construyo software **web, móvil y de escritorio** orientado a resolver problema
 | :--- | :--- | :---: |
 | **CyberOps Associate** | Ciberseguridad / Operaciones | Feb 2025 |
 | **Introduction to Cybersecurity** | Ciberseguridad | May 2024 |
-| **Network Technician Career Path** | Redes & Soporte | May 2024 |
+| **Network Technician Career Path** | Redes &amp; Soporte | May 2024 |
 | **Data Analytics Essentials** | Análisis de Datos | Abr 2024 |
 | **Introduction to IoT** | Internet de las Cosas | Feb 2024 |
-| **CCNA: Switching, Routing, and Wireless Essentials** | Redes & Infraestructura | Ago 2023 |
+| **CCNA: Switching, Routing, and Wireless Essentials** | Redes &amp; Infraestructura | Ago 2023 |
 
 ---
 
-### 📊 Actividad en GitHub
+### Actividad en GitHub
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GokuPrograming&theme=dark&background=0d1117&border=30363d&ring=ffffff&fire=238636&currStreakLabel=c9d1d9&sideNums=c9d1d9&currStreakNum=ffffff" alt="GitHub Streak" height="160"/>
@@ -96,5 +103,5 @@ Construyo software **web, móvil y de escritorio** orientado a resolver problema
 <br/>
 
 <div align="center">
-  <sub><i>"Menos ruido, más software que funciona."</i></sub>
+  <sub><em>Menos ruido, más software que funciona.</em></sub>
 </div>
