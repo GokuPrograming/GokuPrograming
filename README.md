@@ -2,9 +2,14 @@
 
   <h1>Miguel Vera Franco</h1>
 
-  <a href="https://github.com/GokuPrograming">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=550&lines=Desarrollador+de+Software+Full+Stack+%26+Mobile;Kotlin+Multiplatform+%7C+Flutter+%7C+Node.js+%7C+PostgreSQL;Ingeniero+en+Sistemas+Computacionales" alt="Typing SVG" />
-  </a>
+<p>
+    <strong>Ingeniero en Sistemas Computacionales · Full Stack &amp; Mobile</strong>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Web_%26_Mobile-111111?style=flat-square" alt="Focus" />
+    <img src="https://img.shields.io/badge/Backend-Node.js_%7C_Fastify_%7C_Spring-111111?style=flat-square" alt="Backend" />
+    <img src="https://img.shields.io/badge/DB-PostgreSQL-111111?style=flat-square" alt="Database" />
+  </p>
 
   <p>
     <sub>Cortazar, Guanajuato, México · Disponible remoto o en el corredor Celaya / Villagrán / Apaseo el Grande</sub>
